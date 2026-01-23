@@ -7,15 +7,15 @@
     <title>Desafio Full Stack</title>
   </head>
   <body>
-    <nav class="container-card">
-      <h2>DIGITE SEU NOME</h2>
-      <div class="input">
-        <input type="text" name="nome" id="nome" />
-        <button type="submit">ENVIAR</button>
-      </div>
-
-      <h5>Pressione Enter ou Clique</h5>
-    </nav>
+    <div class="container-card">
+        <h2 class="titulo">Digite Seu nome</h2>
+        <form class="formulario" action="/submit" method="post">
+            <input class="input" id="inputNome" type="text" name="nome" placeholder="Digite seu nome" required>
+            <button type="submit">Enviar</button>
+            <p class="mensagem"></p>
+            <h3>Precione enter ou clique</h3>
+        </form>
+    </div>
   </body>
   <script src="script.js"></script>
 </html>
