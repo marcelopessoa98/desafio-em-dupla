@@ -41,13 +41,29 @@ h2 {
   opacity: 0.8;
 }
 
-h5 {
+
+h3 {
   color: #ffffff;
   font-size: 7%;
   text-transform: uppercase;
   letter-spacing: 6px;
   opacity: 0.8;
   margin-top: 50px;
+}
+
+.mensagem {
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 2px;
+  opacity: 0.8;
+  margin-top: 10px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
 }
 
 /*********************************ESTILIZAÇÃO DO INPUT E BUTÃO****************************************/
@@ -71,7 +87,7 @@ button:active {
   transform: scale(0.9);
 }
 
-#nome {
+#inputNome {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
   padding: 10px;
